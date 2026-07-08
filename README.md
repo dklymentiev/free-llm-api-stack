@@ -1,7 +1,8 @@
 # free-llm-api-stack
 
-> Run real workloads on $0 by stacking free LLM tiers. One client, many free
-> backends, automatic failover. Batteries included.
+> **A free LLM API that stays up.** Stack several free LLM API tiers behind one
+> OpenAI-compatible client with automatic failover. Zero dependencies, batteries
+> included.
 
 Most "free LLM API" lists tell you *what* exists. This repo is about *how to
 actually run on free tiers* without hitting a wall: a tiny zero-dependency
